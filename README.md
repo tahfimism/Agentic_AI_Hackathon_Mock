@@ -8,19 +8,6 @@ Minimal todo API with JWT authentication. Each todo has a title, description, de
 - JWT auth (python-jose) + bcrypt password hashing (passlib)
 - Docker / docker-compose
 
-## Run with Docker
-
-```bash
-docker compose up --build
-```
-
-App runs at `http://localhost:8000`. SQLite file persists in the `todo-data` volume.
-
-Optional: set a real secret via env var before starting:
-
-```bash
-SECRET_KEY=some-long-random-string docker compose up --build
-```
 
 ## Run without Docker
 
